@@ -58,3 +58,6 @@ PRODUCT_COPY_FILES += \
 # Vibrator
 $(call soong_config_set,qti_vibrator,effect_lib,libqtivibratoreffect.xiaomi)
 $(call soong_config_set_bool,qti_vibrator,use_effect_stream,true)
+
+# ArsenalsOS: MindTheGapps
+$(call inherit-product, vendor/gapps/arm64/arm64-vendor.mk)
