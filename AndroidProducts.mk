@@ -5,4 +5,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_marble.mk
+    $(LOCAL_DIR)/arsenals_marble.mk
+
+COMMON_LUNCH_CHOICES := \
+    arsenals_marble-user \
+    arsenals_marble-userdebug \
+    arsenals_marble-eng

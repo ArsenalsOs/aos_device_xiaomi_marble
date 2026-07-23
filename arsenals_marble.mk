@@ -10,7 +10,7 @@ $(call inherit-product, device/xiaomi/marble/device.mk)
 # Inherit from common lineage configuration
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_marble
+PRODUCT_NAME := arsenals_marble
 PRODUCT_DEVICE := marble
 # ArsenalsOS: use local releasekey (vendor/lineage-priv/ symlinks to 21.0 keys,
 # keeps signature compatibility with previously releasekey-signed apps).
